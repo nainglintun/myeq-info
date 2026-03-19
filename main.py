@@ -61,7 +61,7 @@ st.sidebar.info(
     This dashboard provides insights into seismic activity in Myanmar from 1970 to 2025. It includes an interactive map, magnitude distribution, and depth analysis of earthquakes.\n
     * **Data Source:** USGS(United States Geological Survey) Earthquake Catalog\n
     * **Time Range:** 1970 - 2025\n
-    * **Features:*interactive mapping with pop-up details, magnitude frequency analysis, and depth-intensity correlation.\n
+    * **Features:** interactive mapping with pop-up details, magnitude frequency analysis, and depth-intensity correlation.\n
     * **Created by:** Naing Lin Htun
     """
 )
